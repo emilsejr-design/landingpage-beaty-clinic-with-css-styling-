@@ -1,0 +1,27 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+#h1-overskrift{
+ font: 1rem sans-serif  ;
+ 
+
+}
+
+main,header{
+  background-color:beige;
+  width: 40%;
+    
+}
+img{
+    width: 100%;
+    border: 10px;
+    border-color: beige;
+}
+
+#h1-bottom{
+    font:bold 3rem sans-serif;
+    text-align: left;
+    
+}
